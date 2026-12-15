@@ -21,7 +21,7 @@ from telebot.types import (
 load_dotenv()
 
 # ================= CONFIGURATION =================
-BOT_TOKEN = os.environ.get("8656702030:AAFgNpQM3_dZBrBJo1RMozkOxKHmVj54f2c", "").strip()
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "6192397919"))
 ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "xenonask9").lstrip("@")
 BASE_URL = os.environ.get("BASE_URL", "http://localhost:8080").rstrip("/")
